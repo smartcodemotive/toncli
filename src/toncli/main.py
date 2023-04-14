@@ -13,6 +13,8 @@ from toncli.modules.utils.system.log import logger
 from toncli.modules.utils.check_hash import check_2_libs_actual, get_libs_paths
 from toncli.modules.utils.text.text_utils import TextUtils
 
+import utils.transport
+import utils.session
 def main():
     '''
     CLI interface definition

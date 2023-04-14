@@ -110,7 +110,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -172,3 +171,5 @@ src/toncli/projects/jetton_wallet/build/*
 src/toncli/projects/wallet/build/*
 !src/toncli/projects/wallet/build/.gitkeep
 !src/toncli/projects/wallet/build/boc/.gitkeep
+config.bat
+node_modules
